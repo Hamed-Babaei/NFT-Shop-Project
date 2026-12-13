@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="overflow-x-hidden">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود و ثبت نام | Iran NFT</title>
+    <link rel="shortcut icon" href="./img/pngaaa 1.png" type="image/x-icon" />
+    <link rel="stylesheet" href="css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="overflow-x-hidden auth-page">
+
+    <header class="auth-header position-relative">
+        <nav class="navbar navbar-expand-lg mt-3 position-relative z-3">
+            <div class="container-fluid container-xl d-flex justify-content-between align-items-center gap-2">
+                <a href="index.html" class="navbar-brand text-light fs-3 fw-bold mb-0">
+                    Iran NFT
+                </a>
+                <a href="index.html"
+                    class="auth-back-link text-light fw-bold fs-5 d-inline-flex align-items-center gap-2 flex-shrink-0">
+                    <img src="img/arrowleft.png" alt="" class="arrowleft" width="22" height="22">
+                    بازگشت
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="auth-main position-relative pb-5">
+        <div class="auth-ellipse auth-ellipse_purple rounded-circle position-absolute"></div>
+        <div class="auth-ellipse auth-ellipse_teal rounded-circle position-absolute"></div>
+
+        <div class="container-fluid container-xl">
+            <div class="row justify-content-center align-items-center min-vh-75 gy-5">
+                <div class="col-lg-5 col-12 d-none d-lg-block">
+                    <div class="auth-promo text-light pe-lg-4">
+                        <p class="fw-light fs-4 mb-4">
+                            بازار جهانی توکن‌های غیرمثلی بر بستر بلاکچین پلیگان
+                        </p>
+                        <h1 class="fw-bold mb-4">
+                            <span class="text-light">به دنیای </span>
+                            <span class="text_FF3C00">NFT های ایرانی</span>
+                            <span class="text-light"> خوش آمدید</span>
+                        </h1>
+                        <p class="text-secondary fw-medium fs-5 lh-lg">
+                            با ورود به حساب، کلکسیون‌ها، مزایده‌ها و کیف پول خود را در یک جا مدیریت کنید.
+                        </p>
+                        <div
+                            class="count_user_site position-relative mt-5 rounded-4 d-inline-flex align-items-center justify-content-between px-4 py-2">
+                            <img src="img/Group 117.png" alt="">
+                            <div class="text-light fw-bold">
+                                <span class="fs-5">+500</span>
+                                <span class="fs-5">هنرمند</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 col-md-8 col-12">
+                    <div class="auth-card box_top_creators rounded-4 p-4 p-lg-5 position-relative z-2">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div
+                                class="d-flex align-items-center justify-content-center bg_gradient_main_site rounded-circle icon_header_container">
+                                <img src="img/user.png" alt="">
+                            </div>
+                            <div class="text-light">
+                                <h2 class="fs-3 fw-bold mb-0">حساب کاربری</h2>
+                                <span class="fs-5 fw-light text-secondary">Login / Sign up</span>
+                            </div>
+                        </div>
+
+                        <ul class="nav nav-pills auth-tabs gap-2 mb-4" id="authTab" role="tablist">
+                            <li class="nav-item flex-fill" role="presentation">
+                                <button class="nav-link active w-100 fw-bold fs-5 rounded-3" id="login-tab"
+                                    data-bs-toggle="pill" data-bs-target="#login-pane" type="button" role="tab"
+                                    aria-controls="login-pane" aria-selected="true">ورود</button>
+                            </li>
+                            <li class="nav-item flex-fill" role="presentation">
+                                <button class="nav-link w-100 fw-bold fs-5 rounded-3" id="register-tab"
+                                    data-bs-toggle="pill" data-bs-target="#register-pane" type="button" role="tab"
+                                    aria-controls="register-pane" aria-selected="false">ثبت نام</button>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content" id="authTabContent">
+                            <div class="tab-pane fade show active" id="login-pane" role="tabpanel"
+                                aria-labelledby="login-tab" tabindex="0">
+                                <form action="#" method="post" class="auth-form">
+                                    <div class="mb-4">
+                                        <label for="login-email" class="form-label text-light fw-medium fs-5 mb-2">ایمیل
+                                            یا شماره موبایل</label>
+                                        <input type="text" id="login-email" name="identifier" required
+                                            autocomplete="username"
+                                            class="form-control auth-input rounded-3 border_FF3C00"
+                                            placeholder="example@mail.com">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="login-password"
+                                            class="form-label text-light fw-medium fs-5 mb-2">رمز عبور</label>
+                                        <input type="password" id="login-password" name="password" required
+                                            autocomplete="current-password"
+                                            class="form-control auth-input rounded-3 border_FF3C00"
+                                            placeholder="رمز عبور خود را وارد کنید">
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input auth-check" type="checkbox" id="remember"
+                                                name="remember">
+                                            <label class="form-check-label text-secondary fw-medium" for="remember">
+                                                مرا به خاطر بسپار
+                                            </label>
+                                        </div>
+                                        <a href="#" class="text_FF3C00 fw-bold">فراموشی رمز عبور؟</a>
+                                    </div>
+                                    <button type="submit"
+                                        class="btn w-100 py-3 rounded-pill bg_gradient_main_site text-light fw-bold fs-4 border-0">
+                                        ورود به حساب
+                                    </button>
+                                </form>
+                            </div>
+
+                            <div class="tab-pane fade" id="register-pane" role="tabpanel"
+                                aria-labelledby="register-tab" tabindex="0">
+                                <form action="#" method="post" class="auth-form">
+                                    <div class="mb-4">
+                                        <label for="register-name" class="form-label text-light fw-medium fs-5 mb-2">نام
+                                            و نام خانوادگی</label>
+                                        <input type="text" id="register-name" name="name" required autocomplete="name"
+                                            class="form-control auth-input rounded-3 border_FF3C00"
+                                            placeholder="نام کامل شما">
+                                    </div>
+                                    <div class="mb-4">
+                                        <label for="register-email"
+                                            class="form-label text-light fw-medium fs-5 mb-2">ایمیل</label>
+                                        <input type="email" id="register-email" name="email" required
+                                            autocomplete="email"
+                                            class="form-control auth-input rounded-3 border_FF3C00"
+                                            placeholder="example@mail.com">
+                                    </div>
+                                    <div class="mb-4">
+                                        <label for="register-password"
+                                            class="form-label text-light fw-medium fs-5 mb-2">رمز عبور</label>
+                                        <input type="password" id="register-password" name="password" required
+                                            autocomplete="new-password"
+                                            class="form-control auth-input rounded-3 border_FF3C00"
+                                            placeholder="حداقل ۸ کاراکتر">
+                                    </div>
+                                    <div class="mb-4">
+                                        <label for="register-password-confirm"
+                                            class="form-label text-light fw-medium fs-5 mb-2">تکرار رمز عبور</label>
+                                        <input type="password" id="register-password-confirm" name="password_confirm"
+                                            required autocomplete="new-password"
+                                            class="form-control auth-input rounded-3 border_FF3C00"
+                                            placeholder="رمز عبور را تکرار کنید">
+                                    </div>
+                                    <div class="form-check mb-4">
+                                        <input class="form-check-input auth-check" type="checkbox" id="terms" required
+                                            name="terms">
+                                        <label class="form-check-label text-secondary fw-medium" for="terms">
+                                            <a href="#" class="text_FF3C00">قوانین و شرایط</a> استفاده را می‌پذیرم
+                                        </label>
+                                    </div>
+                                    <button type="submit"
+                                        class="btn w-100 py-3 rounded-pill bg_FF3C00 text-light fw-bold fs-4 border-0">
+                                        ایجاد حساب کاربری
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="auth-divider d-flex align-items-center gap-3 my-4">
+                            <span class="flex-grow-1 border-top border-secondary opacity-50"></span>
+                            <span class="text-secondary fw-medium fs-6">یا</span>
+                            <span class="flex-grow-1 border-top border-secondary opacity-50"></span>
+                        </div>
+
+                        <button type="button"
+                            class="btn w-100 py-3 rounded-pill border border_FF3C00 text-light fw-bold fs-5 bg-transparent d-flex align-items-center justify-content-center gap-3">
+                            <img src="img/wallet2.png" alt="" width="28" height="28">
+                            اتصال کیف پول
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="auth-footer mt-auto py-4 border-top border-secondary border-opacity-25">
+        <div class="container-fluid container-xl text-center">
+            <p class="text-secondary fw-medium mb-0 fs-6">
+                © Iran NFT — طراحی و توسعه توسط حامدبابایی
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

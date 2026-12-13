@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="overflow-x-hidden">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جزئیات NFT | Iran NFT</title>
+    <link rel="shortcut icon" href="./img/pngaaa 1.png" type="image/x-icon" />
+    <link rel="stylesheet" href="css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="overflow-x-hidden nft-detail-page">
+
+    <header class="nft-detail-header position-relative">
+        <nav class="navbar navbar-expand-lg mt-3">
+            <div class="container-fluid container-xl">
+                <button class="navbar-toggler d-lg-none border-0 shadow-none" type="button"
+                    data-bs-toggle="offcanvas" data-bs-target="#detailNavbar" aria-controls="detailNavbar"
+                    aria-label="باز کردن منو">
+                    <img src="img/navbar-toggler-icon.png" alt="">
+                </button>
+                <a href="index.html" class="navbar-brand text-light fs-1 fw-bold">Iran NFT</a>
+                <div class="d-lg-none">
+                    <a href="login.html" class="me-2"><img src="img/user.png" alt=""></a>
+                </div>
+                <div class="offcanvas offcanvas-start offcanvas-lg mobile-nav-offcanvas" tabindex="-1"
+                    id="detailNavbar" aria-labelledby="detailNavbarLabel">
+                    <div class="offcanvas-header d-lg-none border-bottom border-secondary border-opacity-25">
+                        <h5 class="offcanvas-title text-light fw-bold mb-0" id="detailNavbarLabel">منو</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                            aria-label="بستن"></button>
+                    </div>
+                    <div
+                        class="offcanvas-body d-lg-flex justify-content-lg-between align-items-lg-center bg_dark_md rounded p-3 p-lg-2">
+                        <ul class="navbar-nav w_70 justify-content-center gap-lg-3 gap-1 mobile-nav-list">
+                            <li class="nav-item"><a href="index.html" class="nav-link text-secondary fs-5 fw-bold">صفحه اصلی</a></li>
+                            <li class="nav-item"><a href="index.html#trends" class="nav-link text-secondary fs-5 fw-bold">گالری NFT ایرانی</a></li>
+                        </ul>
+                        <div class="mobile-nav-actions mt-4 mt-lg-0">
+                            <a href="login.html"
+                                class="bg_FF3C00 text-light fw-bold p-3 rounded-3 d-block d-lg-inline-block w-100 w-lg-auto text-center">
+                                <img src="img/user.png" alt=""> ورود / ثبت نام
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="nft-detail-main position-relative pb-5">
+        <div class="nft-detail-ellipse nft-detail-ellipse_green rounded-circle position-absolute"></div>
+        <div class="container-fluid container-xl mt-4">
+            <nav class="nft-breadcrumb mb-4" aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-secondary fw-medium">خانه</a></li>
+                    <li class="breadcrumb-item"><a href="index.html#hot-bids" class="text-secondary fw-medium">گالری</a></li>
+                    <li class="breadcrumb-item active text-light fw-bold" id="breadcrumb-title" aria-current="page">NFT</li>
+                </ol>
+            </nav>
+
+            <div class="row g-4 g-lg-5 align-items-start">
+                <div class="col-lg-7">
+                    <div class="nft-detail-visual box_hot_bids p-3 rounded-4 position-relative">
+                        <div class="img_hot_bids">
+                            <img id="nft-image" src="img/image 5.png" alt="" class="w-100 rounded-4">
+                            <div class="position-absolute d-flex gap-3">
+                                <div id="nft-timer"
+                                    class="bg_blur rounded-pill fw-bold gap-3 d-flex justify-content-center align-items-center text_time_hot_bids text-light">
+                                    <span>8s</span><span>34m</span><span>2h</span>
+                                </div>
+                                <button type="button" aria-label="افزودن به علاقه‌مندی‌ها"
+                                    class="border-0 bg_blur d-flex align-items-center justify-content-center hearet_icon_hot_bids rounded-circle">
+                                    <img src="img/heart.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="nft-detail-block mt-4 box_top_creators rounded-4 p-4">
+                        <h3 class="text-light fw-bold fs-3 mb-3">درباره این اثر</h3>
+                        <p id="nft-description" class="text-secondary fw-medium fs-5 lh-lg mb-0"></p>
+                    </div>
+
+                    <div class="nft-detail-block mt-4 box_top_creators rounded-4 p-4">
+                        <h3 class="text-light fw-bold fs-3 mb-4">ویژگی‌ها</h3>
+                        <div class="row g-3" id="nft-traits"></div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="nft-detail-panel box_top_creators rounded-4 p-4 p-lg-5 position-sticky nft-detail-sticky">
+                        <p class="text-secondary fw-medium fs-5 mb-1">مجموعه</p>
+                        <p id="nft-collection" class="text_FF3C00 fw-bold fs-5 mb-3"></p>
+                        <h1 id="nft-title" class="text-light fw-bold fs-1 mb-2"></h1>
+                        <p class="text-secondary fs-5 mb-4">
+                            اثر
+                            <span id="nft-creator" class="text-light fw-bold"></span>
+                        </p>
+
+                        <div class="nft-price-row bg_blur rounded-4 p-3 mb-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="text-secondary fs-5" id="nft-price-label">آخرین پیشنهاد</span>
+                                <span class="badge bg_FF3C00 text-light fw-bold" id="nft-status">مزایده</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-2">
+                                <span id="nft-price" class="text-light fw-bold fs-2"></span>
+                                <img src="img/Vector (2).png" alt="">
+                            </div>
+                            <p class="text-secondary fw-light fs-6 mt-2 mb-0" id="nft-usd"></p>
+                        </div>
+
+                        <label for="bid-amount" class="form-label text-light fw-medium fs-5">مبلغ پیشنهاد (ETH)</label>
+                        <input type="text" id="bid-amount" inputmode="decimal"
+                            class="form-control auth-input rounded-3 border_FF3C00 mb-3" placeholder="مثلاً 2.85">
+
+                        <div class="d-flex flex-column flex-sm-row gap-3">
+                            <button type="button"
+                                class="btn flex-grow-1 py-3 rounded-pill bg_gradient_main_site text-light fw-bold fs-5 border-0">
+                                ثبت پیشنهاد
+                            </button>
+                            <button type="button"
+                                class="btn flex-grow-1 py-3 rounded-pill border border_FF3C00 text-light fw-bold fs-5 bg-transparent">
+                                خرید فوری
+                            </button>
+                        </div>
+
+                        <ul class="nft-meta-list list-unstyled mt-4 pt-4 border-top border-secondary border-opacity-25">
+                            <li class="d-flex justify-content-between py-2">
+                                <span class="text-secondary">شبکه</span>
+                                <span class="text-light fw-medium">Polygon</span>
+                            </li>
+                            <li class="d-flex justify-content-between py-2">
+                                <span class="text-secondary">شناسه توکن</span>
+                                <span class="text-light fw-medium" id="nft-token-id"></span>
+                            </li>
+                            <li class="d-flex justify-content-between py-2">
+                                <span class="text-secondary">قرارداد</span>
+                                <span class="text-light fw-medium nft-mono" id="nft-contract"></span>
+                            </li>
+                            <li class="d-flex justify-content-between py-2">
+                                <span class="text-secondary">کارمزد پلتفرم</span>
+                                <span class="text-light fw-medium">۲٪</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <section class="mt-5 pt-4">
+                <h3 class="text-light fw-bold fs-2 mb-4">تاریخچه پیشنهادها</h3>
+                <div class="nft-detail-block box_top_creators rounded-4 overflow-hidden">
+                    <ul class="list-unstyled mb-0" id="nft-bid-history"></ul>
+                </div>
+            </section>
+
+            <section class="mt-5 pt-3">
+                <div class="header_container_title mb-4 d-flex justify-content-between align-items-center">
+                    <div class="d-flex align-items-center gap-3">
+                        <div
+                            class="d-flex align-items-center justify-content-center bg_gradient_main_site rounded-circle icon_header_container">
+                            <img src="img/Vector (4).png" alt="">
+                        </div>
+                        <div class="text-light">
+                            <h5 class="fs-3 fw-medium mb-0">NFTهای مشابه</h5>
+                            <span class="fs-4 fw-light">More from gallery</span>
+                        </div>
+                    </div>
+                    <a href="index.html#hot-bids" class="fs-5 text-light">
+                        مشاهده همه <img src="img/arrowleft.png" class="arrowleft" alt="">
+                    </a>
+                </div>
+                <div class="row row-gap-3" id="nft-related"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="auth-footer mt-5 py-4 border-top border-secondary border-opacity-25">
+        <div class="container-fluid container-xl text-center">
+            <p class="text-secondary fw-medium mb-0 fs-6">© Iran NFT — طراحی و توسعه توسط حامدبابایی</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/mobile-nav.js"></script>
+    <script src="js/nft-detail.js"></script>
+</body>
+
+</html>

@@ -8,6 +8,8 @@
 :root{
     --color_07101D:#07101D;
     --color_FF3C00:#FF3C00;
+    --ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+    --duration-hover: 0.32s;
 }
 ul{
     list-style: none;
@@ -355,7 +357,428 @@ footer{
 .form_news_letters{
     width: 70%;
 }
+
+/* Interactive hovers */
+.box_hot_bids,
+a.box_trends,
+.box_top_creators,
+.box_property,
+.wallet_box,
+.nft-detail-block,
+.nft-trait {
+    transition:
+        transform var(--duration-hover) var(--ease-out),
+        box-shadow var(--duration-hover) var(--ease-out),
+        border-color var(--duration-hover) var(--ease-out),
+        background-color var(--duration-hover) var(--ease-out);
+}
+.box_hot_bids {
+    border: 1px solid transparent;
+}
+.box_hot_bids:hover,
+a.box_hot_bids:hover {
+    transform: translateY(-8px);
+    border-color: rgba(255, 60, 0, 0.35);
+    box-shadow:
+        0 20px 48px rgba(0, 0, 0, 0.45),
+        0 0 32px rgba(255, 60, 0, 0.12);
+}
+.box_hot_bids .img_hot_bids {
+    overflow: hidden;
+    border-radius: 1rem;
+}
+.box_hot_bids .img_hot_bids img {
+    transition: transform calc(var(--duration-hover) + 0.08s) var(--ease-out);
+}
+.box_hot_bids:hover .img_hot_bids img {
+    transform: scale(1.05);
+}
+.hearet_icon_hot_bids {
+    transition: transform var(--duration-hover) var(--ease-out), background-color var(--duration-hover);
+    cursor: pointer;
+}
+.box_hot_bids:hover .hearet_icon_hot_bids,
+.hearet_icon_hot_bids:hover {
+    transform: scale(1.1);
+    background-color: rgba(255, 60, 0, 0.25);
+}
+
+a.box_trends:hover {
+    transform: translateY(-10px);
+}
+a.box_trends:hover .caption_box_trends {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+a.box_trends:hover .img_box_trend img {
+    transform: scale(1.04);
+}
+.img_box_trend img {
+    transition: transform var(--duration-hover) var(--ease-out);
+}
+
+.box_top_creators:hover,
+.nft-detail-block:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.32);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+.nft-trait:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255, 60, 0, 0.4);
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.box_property:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.4);
+}
+.wallet_box:hover {
+    transform: translateY(-6px) scale(1.02);
+    filter: brightness(1.08);
+}
+
+a.bg_gradient_main_site,
+button.bg_gradient_main_site,
+a.bg_FF3C00,
+button.bg_FF3C00,
+.input-group-text.bg_07101D,
+.btn.border_FF3C00,
+a.rounded-4.bg_gradient_main_site,
+a.rounded-3.bg_FF3C00 {
+    transition:
+        transform var(--duration-hover) var(--ease-out),
+        box-shadow var(--duration-hover) var(--ease-out),
+        filter var(--duration-hover);
+}
+a.bg_gradient_main_site:hover,
+button.bg_gradient_main_site:hover,
+a.rounded-4.bg_gradient_main_site:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 12px 32px rgba(188, 5, 5, 0.35), 0 0 24px rgba(112, 17, 173, 0.25);
+    color: #fff;
+}
+a.bg_FF3C00:hover,
+button.bg_FF3C00:hover,
+a.rounded-3.bg_FF3C00:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 12px 28px rgba(255, 60, 0, 0.45);
+    color: #fff;
+    filter: brightness(1.06);
+}
+.input-group-text.bg_07101D:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+}
+.btn.border_FF3C00:hover {
+    transform: translateY(-3px);
+    background-color: rgba(255, 60, 0, 0.12) !important;
+    box-shadow: 0 0 20px rgba(255, 60, 0, 0.25);
+}
+
+.icon_footer_link {
+    transition: transform var(--duration-hover) var(--ease-out), box-shadow var(--duration-hover);
+}
+.icon_footer_link:hover {
+    transform: translateY(-4px) scale(1.06);
+    box-shadow: 0 8px 24px rgba(255, 255, 255, 0.12);
+}
+.icon_footer_instagram:hover {
+    box-shadow: 0 8px 28px rgba(255, 18, 18, 0.35);
+}
+
+.navbar-nav .nav-link {
+    transition: color var(--duration-hover), transform var(--duration-hover);
+}
+.navbar-nav .nav-link:hover {
+    color: #fff !important;
+    transform: translateY(-1px);
+}
+
+.header_container_title > div:last-child a {
+    transition: opacity var(--duration-hover), transform var(--duration-hover);
+}
+.header_container_title > div:last-child a:hover {
+    opacity: 0.9;
+    transform: translateX(-4px);
+}
+.header_container_title > div:last-child a:hover .arrowleft {
+    transform: translateX(-3px);
+}
+.arrowleft {
+    transition: transform var(--duration-hover) var(--ease-out);
+}
+
+.auth-tabs .nav-link:not(.active):hover {
+    color: #fff;
+    border-color: rgba(255, 60, 0, 0.5);
+    background-color: rgba(255, 60, 0, 0.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .box_hot_bids:hover,
+    a.box_trends:hover,
+    .box_top_creators:hover,
+    .box_property:hover,
+    .wallet_box:hover,
+    a.bg_gradient_main_site:hover,
+    a.bg_FF3C00:hover,
+    button.bg_gradient_main_site:hover,
+    button.bg_FF3C00:hover {
+        transform: none;
+    }
+    .box_hot_bids:hover .img_hot_bids img,
+    a.box_trends:hover .img_box_trend img {
+        transform: none;
+    }
+}
+
+/* Auth (login / register) */
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.auth-page .auth-header {
+    position: relative;
+    z-index: 30;
+    isolation: isolate;
+}
+.auth-page .auth-main {
+    position: relative;
+    z-index: 1;
+}
+.auth-back-link {
+    position: relative;
+    z-index: 31;
+    padding: 0.65rem 0.5rem;
+    min-height: 44px;
+    min-width: 44px;
+    -webkit-tap-highlight-color: transparent;
+}
+.auth-back-link:hover {
+    color: #fff !important;
+    opacity: 0.9;
+}
+.auth-page header::before,
+.auth-page header::after {
+    pointer-events: none;
+}
+.auth-header::before {
+    content: '';
+    width: 704px;
+    height: 676px;
+    background-image: radial-gradient(#3D0D58 38%, #070F1C 0);
+    position: absolute;
+    filter: blur(74px);
+    opacity: 0.35;
+    right: -200px;
+    top: -220px;
+    z-index: -1;
+    pointer-events: none;
+}
+.auth-header::after {
+    content: '';
+    background-image: url('../img/Group\ 1.png');
+    background-repeat: no-repeat;
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -2;
+    pointer-events: none;
+    opacity: 0.85;
+}
+.auth-main {
+    flex: 1;
+}
+.min-vh-75 {
+    min-height: calc(100vh - 220px);
+}
+.auth-ellipse {
+    filter: blur(50px);
+    z-index: 0;
+    pointer-events: none;
+}
+.auth-ellipse_purple {
+    width: 520px;
+    height: 520px;
+    top: 20%;
+    left: -12%;
+    background: radial-gradient(62.37% 62.37% at 50% 50%, rgba(189, 9, 95, 0.15) 37.62%, rgba(7, 15, 28, 0) 100%);
+}
+.auth-ellipse_teal {
+    width: 480px;
+    height: 480px;
+    bottom: 5%;
+    right: -8%;
+    background: radial-gradient(62.37% 62.37% at 50% 50%, rgba(8, 164, 117, 0.12) 28.57%, rgba(7, 15, 28, 0) 100%);
+}
+.auth-card {
+    height: auto;
+    backdrop-filter: blur(12px);
+}
+.auth-tabs .nav-link {
+    color: var(--bs-secondary-color);
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid transparent;
+}
+.auth-tabs .nav-link.active {
+    color: #fff;
+    background-color: var(--color_FF3C00);
+    border-color: var(--color_FF3C00);
+}
+.auth-input {
+    background-color: rgba(7, 16, 29, 0.85);
+    color: #fff;
+    border-width: 1px;
+    padding: 0.85rem 1.1rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+.auth-input::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+.auth-input:focus {
+    background-color: rgba(7, 16, 29, 0.95);
+    color: #fff;
+    border-color: var(--color_FF3C00);
+    box-shadow: 0 0 0 0.2rem rgba(255, 60, 0, 0.15);
+}
+.auth-check {
+    background-color: transparent;
+    border-color: rgba(255, 255, 255, 0.4);
+}
+.auth-check:checked {
+    background-color: var(--color_FF3C00);
+    border-color: var(--color_FF3C00);
+}
+.auth-promo .count_user_site {
+    position: relative;
+    bottom: auto;
+    right: auto;
+}
+.auth-footer {
+    background-color: #091028;
+}
+
+/* NFT detail */
+.nft-detail-page {
+    min-height: 100vh;
+}
+.nft-detail-header::before {
+    content: '';
+    width: 640px;
+    height: 620px;
+    background-image: radial-gradient(#3D0D58 38%, #070F1C 0);
+    position: absolute;
+    filter: blur(74px);
+    opacity: 0.35;
+    right: -180px;
+    top: -200px;
+    z-index: -1;
+    pointer-events: none;
+}
+.nft-detail-ellipse_green {
+    width: 700px;
+    height: 700px;
+    left: -15%;
+    bottom: 10%;
+    z-index: 0;
+    filter: blur(50px);
+    pointer-events: none;
+    background: radial-gradient(62.37% 62.37% at 50% 50%, rgba(8, 164, 117, 0.12) 28.57%, rgba(7, 15, 28, 0) 100%);
+}
+.nft-detail-main {
+    z-index: 1;
+}
+.nft-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+    color: rgba(255, 255, 255, 0.35);
+}
+.nft-detail-block {
+    height: auto;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+}
+.nft-detail-panel {
+    height: auto;
+    top: 1rem;
+}
+.nft-detail-sticky {
+    backdrop-filter: blur(12px);
+}
+.nft-mono {
+    font-family: Gilroy_Bold, kalameh, sans-serif;
+    font-size: 0.95rem;
+    direction: ltr;
+    unicode-bidi: isolate;
+}
+.nft-trait {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.nft-bid-row:nth-child(odd) {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Mobile nav sidebar (offcanvas from right in RTL) */
 @media screen and (max-width:991.98px) {
+    .mobile-nav-offcanvas {
+        width: min(88vw, 300px) !important;
+        background-color: #121a27;
+        border-inline-start: 1px solid rgba(255, 255, 255, 0.12);
+        transition: transform 0.42s var(--ease-out) !important;
+    }
+    .mobile-nav-offcanvas .offcanvas-body {
+        background-color: transparent !important;
+    }
+    .mobile-nav-offcanvas .mobile-nav-list {
+        width: 100% !important;
+    }
+    .mobile-nav-offcanvas .nav-link {
+        padding: 0.85rem 0.25rem;
+        border-radius: 0.5rem;
+        transition: background-color var(--duration-hover), color var(--duration-hover);
+    }
+    .mobile-nav-offcanvas .nav-link:hover,
+    .mobile-nav-offcanvas .nav-link:focus {
+        background-color: rgba(255, 60, 0, 0.12);
+        color: #fff !important;
+    }
+    .offcanvas-backdrop {
+        transition: opacity 0.42s var(--ease-out);
+    }
+}
+@media screen and (min-width:992px) {
+    .mobile-nav-offcanvas.offcanvas-lg {
+        background-color: transparent;
+        border: none;
+    }
+}
+
+@media screen and (max-width:991.98px) {
+    .nft-detail-sticky {
+        position: static !important;
+    }
+    .nft-detail-ellipse_green {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media screen and (max-width:991.98px) {
+    .auth-header::before {
+        width: 40%;
+        height: 40%;
+        right: 60%;
+    }
+    .auth-header::after {
+        display: none;
+    }
+    .auth-ellipse_purple,
+    .auth-ellipse_teal {
+        width: 280px;
+        height: 280px;
+    }
     .bg_dark_md{
         background-color: var(--bs-secondary-color);
     }

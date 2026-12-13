@@ -16,7 +16,9 @@
         <nav class="navbar navbar-expand-lg mt-3">
             <div class="container-fluid container-xl">
 
-                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <button class="navbar-toggler d-lg-none border-0 shadow-none" type="button"
+                    data-bs-toggle="offcanvas" data-bs-target="#navbarNav" aria-controls="navbarNav"
+                    aria-label="باز کردن منو">
                     <img src="img/navbar-toggler-icon.png" alt="">
                 </button>
                 <a href="#" class="navbar-brand text-light fs-1 fw-bold">
@@ -26,37 +28,44 @@
                     <a href="#" class="me-3">
                         <img src="img/search.png" alt="">
                     </a>
-                    <a href="#">
+                    <a href="login.html">
                         <img src="img/user.png" alt="">
                     </a>
                 </div>
-                <div class="collapse navbar-collapse justify-content-lg-between bg_dark_md rounded p-2" id="navbarNav">
-
-
-                    <ul class="navbar-nav w_70 justify-content-center gap-3">
-                        <li class="nav-item">
-                            <a href="#" class="nav-link text-secondary fs-5 fw-bold">صفحه اصلی</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link text-secondary  fs-5 fw-bold">آموزش NFT </a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link text-secondary  fs-5 fw-bold">گالری NFT ایرانی</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link text-secondary  fs-5 fw-bold">تبلیغ NFT </a>
-                        </li>
-                    </ul>
-                    <div>
-                        <a href="#" class="me-2">
-                            <img src="img/shoppingcart.png" alt="">
-                        </a>
-                        <a href="#" class="bg_FF3C00 text-light fw-bold p-3 rounded-3 d-none d-lg-inline-block">
-                            <img src="img/user.png" alt="">
-                            ورود / ثبت نام
-                        </a>
+                <div class="offcanvas offcanvas-start offcanvas-lg mobile-nav-offcanvas" tabindex="-1"
+                    id="navbarNav" aria-labelledby="navbarNavLabel">
+                    <div class="offcanvas-header d-lg-none border-bottom border-secondary border-opacity-25">
+                        <h5 class="offcanvas-title text-light fw-bold mb-0" id="navbarNavLabel">منو</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                            aria-label="بستن"></button>
                     </div>
-
+                    <div
+                        class="offcanvas-body d-lg-flex justify-content-lg-between align-items-lg-center bg_dark_md rounded p-3 p-lg-2">
+                        <ul class="navbar-nav w_70 justify-content-center gap-lg-3 gap-1 mobile-nav-list">
+                            <li class="nav-item">
+                                <a href="#" class="nav-link text-secondary fs-5 fw-bold">صفحه اصلی</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link text-secondary fs-5 fw-bold">آموزش NFT </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="index.html#trends" class="nav-link text-secondary fs-5 fw-bold">گالری NFT ایرانی</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link text-secondary fs-5 fw-bold">تبلیغ NFT </a>
+                            </li>
+                        </ul>
+                        <div class="mobile-nav-actions mt-4 mt-lg-0 text-lg-end">
+                            <a href="#" class="me-2 d-none d-lg-inline-block">
+                                <img src="img/shoppingcart.png" alt="">
+                            </a>
+                            <a href="login.html"
+                                class="bg_FF3C00 text-light fw-bold p-3 rounded-3 d-block d-lg-inline-block w-100 w-lg-auto text-center">
+                                <img src="img/user.png" alt="">
+                                ورود / ثبت نام
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </nav>
@@ -148,8 +157,8 @@
                 </div>
 
                 <div class="">
-                    <a href="#">
-                        <span class="fs-5 text-light">مشاهده همه</span>
+                    <a href="#" class="d-inline-flex align-items-center gap-1 text-decoration-none">
+                        <span class="fs-5 text-light d-none d-lg-inline">مشاهده همه</span><span class="fs-5 text-light d-lg-none">همه</span>
                         <img src="img/arrowleft.png" class="arrowleft" alt="">
                     </a>
                 </div>
@@ -233,7 +242,7 @@
         <!-- wallet -->
 
         <!-- hot bids -->
-        <div class="container-fluid position-relative ">
+        <div class="container-fluid position-relative " id="hot-bids">
 
             <div class="container-fluid container-xl mt-5 ">
                 <div class="header_container_title mb-5 d-flex justify-content-between align-items-center">
@@ -252,8 +261,8 @@
                     </div>
 
                     <div class="">
-                        <a href="#">
-                            <span class="fs-5 text-light">مشاهده همه</span>
+                        <a href="#" class="d-inline-flex align-items-center gap-1 text-decoration-none">
+                            <span class="fs-5 text-light d-none d-lg-inline">مشاهده همه</span><span class="fs-5 text-light d-lg-none">همه</span>
                             <img src="img/arrowleft.png" class="arrowleft" alt="">
                         </a>
                     </div>
@@ -262,7 +271,7 @@
                     <div class="col-12 col-sm-6 col-lg-4">
                         <div class="box_hot_bids p-3 rounded-4 position-relative">
                             <div class="img_hot_bids">
-                                <img src="img/image 5.png" alt="" class="w-100 rounded-4">
+                                <a href="nft-detail.html?id=digi-boy"><img src="img/image 5.png" alt="Digi Boy" class="w-100 rounded-4"></a>
                                 <div class="position-absolute d-flex gap-3">
                                     <div
                                         class="bg_blur rounded-pill fw-bold gap-3 d-flex justify-content-center align-items-center text_time_hot_bids text-light">
@@ -279,7 +288,7 @@
                             </div>
                             <div class="caption_hot_bids text-light">
                                 <div class="text-end mt-3">
-                                    <h5 class="fs-3 fw-bold">Digi Boy</h5>
+                                    <h5 class="fs-3 fw-bold"><a href="nft-detail.html?id=digi-boy" class="text-light">Digi Boy</a></h5>
                                     <p class="fs-5 my-3">By Negar</p>
                                 </div>
                                 <div class="d-flex justify-content-between align-items-center">
@@ -292,7 +301,7 @@
                                     </div>
                                 </div>
                                 <div class="mt-4">
-                                    <a href="#"
+                                    <a href="nft-detail.html?id=digi-boy"
                                         class="bg_gradient_main_site text-center py-2 py-lg-3 text-light fw-bold w-50 rounded-4 d-block">
                                         پیشنهاد سریع
                                     </a>
@@ -303,7 +312,7 @@
                     <div class="col-12 col-sm-6  col-lg-4">
                         <div class="box_hot_bids p-3 rounded-4 position-relative">
                             <div class="img_hot_bids">
-                                <img src="img/image 5 (2).png" alt="" class="w-100 rounded-4">
+                                <a href="nft-detail.html?id=angry-ape"><img src="img/image 5 (2).png" alt="Angry Ape" class="w-100 rounded-4"></a>
                                 <div class="position-absolute d-flex gap-3">
                                     <div
                                         class="bg_blur rounded-pill fw-bold gap-3 d-flex justify-content-center align-items-center text_time_hot_bids text-light">
@@ -320,7 +329,7 @@
                             </div>
                             <div class="caption_hot_bids text-light">
                                 <div class="text-end mt-3">
-                                    <h5 class="fs-3 fw-bold">Angry Ape</h5>
+                                    <h5 class="fs-3 fw-bold"><a href="nft-detail.html?id=angry-ape" class="text-light">Angry Ape</a></h5>
                                     <p class="fs-5 my-3">By Farshad</p>
                                 </div>
                                 <div class="d-flex justify-content-between align-items-center">
@@ -333,7 +342,7 @@
                                     </div>
                                 </div>
                                 <div class="mt-4">
-                                    <a href="#"
+                                    <a href="nft-detail.html?id=angry-ape"
                                         class="bg_gradient_main_site text-center py-2 py-lg-3 text-light fw-bold w-50 rounded-4 d-block">
                                         پیشنهاد سریع
                                     </a>
@@ -344,7 +353,7 @@
                     <div class="col-12 col-sm-6 col-lg-4">
                         <div class="box_hot_bids p-3 rounded-4 position-relative">
                             <div class="img_hot_bids">
-                                <img src="img/image 5 (3).png" alt="" class="w-100 rounded-4">
+                                <a href="nft-detail.html?id=virtualland"><img src="img/image 5 (3).png" alt="Virtualland" class="w-100 rounded-4"></a>
                                 <div class="position-absolute d-flex gap-3">
                                     <div
                                         class="bg_blur rounded-pill fw-bold gap-3 d-flex justify-content-center align-items-center text_time_hot_bids text-light">
@@ -361,7 +370,7 @@
                             </div>
                             <div class="caption_hot_bids text-light">
                                 <div class="text-end mt-3">
-                                    <h5 class="fs-3 fw-bold">Virtualland</h5>
+                                    <h5 class="fs-3 fw-bold"><a href="nft-detail.html?id=virtualland" class="text-light">Virtualland</a></h5>
                                     <p class="fs-5 my-3">By Amirhossein</p>
                                 </div>
                                 <div class="d-flex justify-content-between align-items-center">
@@ -374,7 +383,7 @@
                                     </div>
                                 </div>
                                 <div class="mt-4">
-                                    <a href="#"
+                                    <a href="nft-detail.html?id=virtualland"
                                         class="bg_gradient_main_site text-center py-2 py-lg-3 text-light fw-bold w-50 rounded-4 d-block">
                                         پیشنهاد سریع
                                     </a>
@@ -404,7 +413,7 @@
                         </div>
 
                         <h4 class="fs-2 mb-3">سرعت</h4>
-                        <p class="fw-light fs-5 lh-lg">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است</p>
+                        <p class="fw-light fs-5 lh-lg">معاملات و ثبت مالکیت روی شبکه پلیگان در چند ثانیه انجام می‌شود تا بخرید، فروش و انتقال NFT بدون انتظار طولانی ممکن باشد.</p>
                     </div>
                 </div>
 
@@ -419,7 +428,7 @@
                         </div>
 
                         <h4 class="fs-2 mb-3">امنیت</h4>
-                        <p class="fw-light fs-5 lh-lg">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است</p>
+                        <p class="fw-light fs-5 lh-lg">هر توکن روی بلاکچین ثبت می‌شود و مالکیت آن قابل تأیید است؛ کیف پول شما فقط با اجازه خودتان به قراردادهای هوشمند متصل می‌شود.</p>
                     </div>
                 </div>
 
@@ -433,7 +442,7 @@
                         </div>
 
                         <h4 class="fs-2 mb-3">پشتیبانی</h4>
-                        <p class="fw-light fs-5 lh-lg">لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است</p>
+                        <p class="fw-light fs-5 lh-lg">تیم پشتیبانی در تمام مراحل—از اتصال کیف پول تا انتشار و فروش آثار—همراه هنرمندان و خریداران است و در ساعات کاری پاسخگوست.</p>
                     </div>
                 </div>
             </div>
@@ -441,7 +450,7 @@
         <!-- property -->
 
         <!-- trends -->
-        <div class="container-fluid position-relative ">
+        <div class="container-fluid position-relative " id="trends">
 
             <div class="container-fluid container-xl  mt-5 pt-5">
                 <div class="header_container_title   d-flex justify-content-between align-items-center">
@@ -461,17 +470,17 @@
                     </div>
 
                     <div class="">
-                        <a href="#">
-                            <span class="fs-5 text-light">مشاهده همه</span>
+                        <a href="#" class="d-inline-flex align-items-center gap-1 text-decoration-none">
+                            <span class="fs-5 text-light d-none d-lg-inline">مشاهده همه</span><span class="fs-5 text-light d-lg-none">همه</span>
                             <img src="img/arrowleft.png" class="arrowleft" alt="">
                         </a>
                     </div>
                 </div>
                 <div class="row">
                     <div class="col-12 col-sm-6 col-md-4">
-                        <div class="box_trends">
+                        <a href="nft-detail.html?id=devols-mahsa" class="text-decoration-none d-block box_trends">
                             <div class="img_box_trend text-center">
-                                <img src="img/image 6.png" class=" rounded-3" alt="">
+                                <img src="img/image 6.png" class=" rounded-3" alt="D'EVOLs by Mahsa">
                             </div>
                             <div class="caption_box_trends rounded-3 px-3">
                                 <h5 class="text-light fw-medium text-end fs-3">D'EVOLs</h5>
@@ -495,13 +504,13 @@
                                     </div>
                                 </div>
                             </div>
-                        </div>
+                        </a>
                     </div>
 
                     <div class="col-12 col-sm-6 col-md-4">
-                        <div class="box_trends">
+                        <a href="nft-detail.html?id=devols-amir" class="text-decoration-none d-block box_trends">
                             <div class="img_box_trend text-center">
-                                <img src="img/image 6 (2).png" class=" rounded-3" alt="">
+                                <img src="img/image 6 (2).png" class=" rounded-3" alt="D'EVOLs by Amir">
                             </div>
                             <div class="caption_box_trends rounded-3 px-3">
                                 <h5 class="text-light fw-medium text-end fs-3">D'EVOLs</h5>
@@ -525,13 +534,13 @@
                                     </div>
                                 </div>
                             </div>
-                        </div>
+                        </a>
                     </div>
 
                     <div class="col-12 col-sm-6 col-md-4">
-                        <div class="box_trends">
+                        <a href="nft-detail.html?id=devols-reza" class="text-decoration-none d-block box_trends">
                             <div class="img_box_trend text-center">
-                                <img src="img/image 6 (3).png" class=" rounded-3" alt="">
+                                <img src="img/image 6 (3).png" class=" rounded-3" alt="D'EVOLs by Reza">
                             </div>
                             <div class="caption_box_trends rounded-3 px-3">
                                 <h5 class="text-light fw-medium text-end fs-3">D'EVOLs</h5>
@@ -555,7 +564,7 @@
                                     </div>
                                 </div>
                             </div>
-                        </div>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -582,8 +591,8 @@
                     </div>
 
                     <div class="">
-                        <a href="#">
-                            <span class="fs-5 text-light">مشاهده همه</span>
+                        <a href="#" class="d-inline-flex align-items-center gap-1 text-decoration-none">
+                            <span class="fs-5 text-light d-none d-lg-inline">مشاهده همه</span><span class="fs-5 text-light d-lg-none">همه</span>
                             <img src="img/arrowleft.png" class="arrowleft" alt="">
                         </a>
                     </div>
@@ -945,6 +954,9 @@
                 </div>
             </div>
             <div class="Ellipse_4 rounded-circle z-1 position-absolute"></div>
+            <div class="text-center pt-4 mt-4 border-top border-secondary border-opacity-25 position-relative z-3">
+                <p class="text-secondary fw-medium mb-0 fs-6">© Iran NFT — طراحی و توسعه توسط حامدبابایی</p>
+            </div>
         </div>
     </footer>
 
@@ -952,6 +964,7 @@
 
 
     <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/mobile-nav.js"></script>
 </body>
 
 </html>
